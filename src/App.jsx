@@ -495,7 +495,90 @@ const jobsData = [
     description: 'Test and debug video games before release.',
     requirements: ['Game Development', 'Testing', 'QA'],
     details: 'TestPlay is a game QA company. Salary: $85k/year. Location: Hybrid.'
-  }
+  },
+  // Python Jobs
+  {
+    id: 61,
+    title: 'Python Developer',
+    company: 'PyTech',
+    description: 'Develop backend services and automation scripts using Python.',
+    requirements: ['Python', 'Backend', 'APIs'],
+    details: 'PyTech specializes in backend and automation. Salary: $100k/year. Location: Remote.'
+  },
+  {
+    id: 62,
+    title: 'Data Scientist (Python)',
+    company: 'DataWiz',
+    description: 'Analyze data and build ML models with Python.',
+    requirements: ['Python', 'Machine Learning', 'Pandas', 'NumPy'],
+    details: 'DataWiz is a data science company. Salary: $120k/year. Location: Hybrid.'
+  },
+  {
+    id: 63,
+    title: 'Django Web Developer',
+    company: 'WebPy',
+    description: 'Build web applications using Django and Python.',
+    requirements: ['Python', 'Django', 'Web Development'],
+    details: 'WebPy is a web development agency. Salary: $105k/year. Location: Remote.'
+  },
+  {
+    id: 64,
+    title: 'Python Automation Engineer',
+    company: 'AutoPy',
+    description: 'Automate business processes using Python scripts.',
+    requirements: ['Python', 'Automation', 'Scripting'],
+    details: 'AutoPy is an automation firm. Salary: $98k/year. Location: Onsite.'
+  },
+  {
+    id: 65,
+    title: 'AI/ML Engineer (Python)',
+    company: 'AIMinds',
+    description: 'Develop AI and ML solutions using Python.',
+    requirements: ['Python', 'AI', 'Deep Learning', 'TensorFlow'],
+    details: 'AIMinds is an AI research company. Salary: $130k/year. Location: Hybrid.'
+  },
+    // Python Jobs
+  {
+    id: 61,
+    title: 'Python Developer',
+    company: 'PyTech',
+    description: 'Develop backend services and automation scripts using Python.',
+    requirements: ['Python', 'Backend', 'APIs'],
+    details: 'PyTech specializes in backend and automation. Salary: $100k/year. Location: Remote.'
+  },
+  {
+    id: 62,
+    title: 'Data Scientist (Python)',
+    company: 'DataWiz',
+    description: 'Analyze data and build ML models with Python.',
+    requirements: ['Python', 'Machine Learning', 'Pandas', 'NumPy'],
+    details: 'DataWiz is a data science company. Salary: $120k/year. Location: Hybrid.'
+  },
+  {
+    id: 63,
+    title: 'Django Web Developer',
+    company: 'WebPy',
+    description: 'Build web applications using Django and Python.',
+    requirements: ['Python', 'Django', 'Web Development'],
+    details: 'WebPy is a web development agency. Salary: $105k/year. Location: Remote.'
+  },
+  {
+    id: 64,
+    title: 'Python Automation Engineer',
+    company: 'AutoPy',
+    description: 'Automate business processes using Python scripts.',
+    requirements: ['Python', 'Automation', 'Scripting'],
+    details: 'AutoPy is an automation firm. Salary: $98k/year. Location: Onsite.'
+  },
+  {
+    id: 65,
+    title: 'AI/ML Engineer (Python)',
+    company: 'AIMinds',
+    description: 'Develop AI and ML solutions using Python.',
+    requirements: ['Python', 'AI', 'Deep Learning', 'TensorFlow'],
+    details: 'AIMinds is an AI research company. Salary: $130k/year. Location: Hybrid.'
+  },
+
 ];
 
 
